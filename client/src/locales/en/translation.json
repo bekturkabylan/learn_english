@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "lessons": "Lessons",
+    "chat": "Chat",
+    "dictionary": "Dictionary",
+    "logout": "Logout"
+  },
+  "landing": {
+    "title": "Master English, Unlock the World",
+    "subtitle": "Join thousands of students learning English through interactive lessons, real-time chat, and engaging exercises. Start from A1 and reach C1 fluency.",
+    "startFree": "Start Learning Free",
+    "haveAccount": "I already have an account",
+    "structuredTitle": "Structured Lessons",
+    "structuredDesc": "From A1 to C1, follow a clear path to fluency.",
+    "gamifiedTitle": "Gamified Learning",
+    "gamifiedDesc": "Earn points, collect badges, and keep your streak alive.",
+    "liveTitle": "Live Practice",
+    "liveDesc": "Chat with other learners in real-time rooms."
+  },
+  "auth": {
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Login to continue learning",
+    "email": "Email",
+    "password": "Password",
+    "loginBtn": "Login",
+    "noAccount": "Don't have an account?",
+    "register": "Register",
+    "registerTitle": "Create Account",
+    "registerSubtitle": "Start your English learning journey",
+    "username": "Username",
+    "registerBtn": "Register",
+    "hasAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "subtitle": "Continue your English learning journey.",
+    "totalPoints": "Total Points",
+    "currentStreak": "Current Streak",
+    "lessonsCompleted": "Lessons Completed",
+    "yourProgress": "Your Progress",
+    "overallCompletion": "Overall Completion",
+    "level": "Level",
+    "nextUp": "Next Up",
+    "viewAll": "View All",
+    "continueTitle": "Continue Learning",
+    "continueDesc": "Jump back into your curriculum and keep the streak alive.",
+    "browseLessons": "Browse Lessons"
+  },
+  "lessons": {
+    "title": "Lessons Library",
+    "subtitle": "Browse lessons by level and start learning.",
+    "allLevels": "All Levels",
+    "startLesson": "Start Lesson"
+  },
+  "lessonDetail": {
+    "readyTitle": "Ready to test your knowledge?",
+    "readyDesc": "Complete the exercises to earn up to {{points}} points.",
+    "startExercises": "Start Exercises",
+    "vocabulary": "Vocabulary",
+    "grammar": "Grammar"
+  },
+  "exercise": {
+    "question": "Question",
+    "of": "of",
+    "typeAnswer": "Type your answer...",
+    "translate": "Translate to Russian...",
+    "submit": "Submit Results",
+    "next": "Next Question",
+    "score": "Score",
+    "earnedPoints": "You earned {{points}} points!",
+    "newBadges": "New Badges Earned!",
+    "goDashboard": "Go to Dashboard",
+    "moreLessons": "More Lessons"
+  },
+  "chat": {
+    "rooms": "Chat Rooms",
+    "online": "users online",
+    "placeholder": "Message #{{room}}..."
+  },
+  "dictionary": {
+    "title": "Dictionary",
+    "subtitle": "Search for words, meanings, and pronunciation.",
+    "searchPlaceholder": "Search word...",
+    "allLevels": "All Levels",
+    "search": "Search",
+    "noWords": "No words found",
+    "tryAdjusting": "Try adjusting your search or filters.",
+    "synonyms": "Synonyms",
+    "antonyms": "Antonyms"
+  },
+  "placement": {
+    "title": "Placement Test",
+    "subtitle": "Answer the following questions so we can determine your English level.",
+    "yourLevel": "Your Level",
+    "correct": "Correct",
+    "total": "Total",
+    "startLearning": "Start Learning",
+    "finish": "Finish Test",
+    "dashboardTitle": "Find Your English Level",
+    "dashboardDesc": "Take a quick 10-question test to determine your level and get personalized lesson recommendations.",
+    "startBtn": "Start Placement Test"
+  }
+}
