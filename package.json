@@ -1,0 +1,15 @@
+{
+  "name": "english-learning-platform",
+  "version": "1.0.0",
+  "description": "Fullstack English Learning Platform",
+  "scripts": {
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install",
+    "build-client": "cd client && npm run build",
+    "build": "npm run install-server && npm run install-client && npm run build-client",
+    "start": "cd server && npm start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
